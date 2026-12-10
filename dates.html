@@ -21,7 +21,7 @@
 			color:purple;}
 
 	  h2{color:#654477;
-			font-size:45px;
+			font-size:50px;
 			margin-bottom: 5px;}
 
       hr{border:none;
@@ -29,22 +29,30 @@
 		
 	  .entry {
 		  background-color: #F8F0FA;
-		  padding: 15px;
+		  padding: 10px;
 		  border-radius: 10px;
 		  box-shadow: 4px 4px 0px #C5AED6;
 		  margin-top: 30px; 
 	      border:2px solid #AE9BBF;}
+	
+	.header{display: flex;
+    justify-content: space-between;
+    align-items: center;}
 	  
 	  h3 {color: #654477;
-		  font-size: 28px;}
+		  font-size: 32px;
+		margin: 5px 0;}
 
-     .entry p {color: #E6D9F2;
-			   font-size: 20px;
+     .entry p {color: #660D36;
+               font-size: 25px;
+		margin-top:10px;}
+
+     .entry .date{         padding: 10px;
+		           border-radius: 10px;
+		           margin: 0 0 0 20px;
 			   background-color: #654477;
-		  	   padding: 15px;
-		       border-radius: 10px;
-			  margin-left:200px}
-		
+			   color: #E6D9F2; }	
+
     </style>
   </head>
   
@@ -52,8 +60,9 @@
     <h2>📌 Journal</h2>
 	  
 	<div class="entry">
+		<div class="header">
 		<h3> The start of it all</h3>
-		<p> 4 Sept, 2026</p>
+		<p class="date"> 4 Sept, 2026</p> </div>
 		<p> Started yapping [psstttt... Nunu started it all]</p>
 	</div>
   </body>

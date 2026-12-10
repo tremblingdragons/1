@@ -1,69 +1,88 @@
 <!doctype html>
-<html>
-  
-  <head> 
-    <link href="https://fonts.cdnfonts.com/css/messy-handwritten" rel="stylesheet">
-    
-    <title>
-      Calendar ♡
-    </title>
-  
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://fonts.cdnfonts.com/css/messy-handwritten"
+      rel="stylesheet"
+    />
+
+    <title>Calendar ♡</title>
+
     <style>
-      body { background-color:#E6D9F2;
-			font-family:'messy handwritten',sans-serif;
-			width:500px;
-			margin:auto; }
+      body {
+        width: 500px;
+        margin: auto;
+        background-color: #e6d9f2;
+        font-family: "messy handwritten", sans-serif;
+      }
 
-	  p{color:#660D36;
-			font-size:25px;}
+      p,
+      a {
+        color: #660d36;
+        font-size: 25px;
+      }
 
-	  a{font-size:25px;
-			color:purple;}
+      h2 {
+        margin-bottom: 5px;
+        color: #654477;
+        font-size: 50px;
+      }
 
-	  h2{color:#654477;
-			font-size:50px;
-			margin-bottom: 5px;}
+      hr {
+        border: none;
+        border-top: 2px dashed #3e0915;
+      }
 
-      hr{border:none;
-			border-top:2px dashed #3E0915;}
-		
-	  .entry {
-		  background-color: #F8F0FA;
-		  padding: 10px;
-		  border-radius: 10px;
-		  box-shadow: 4px 4px 0px #C5AED6;
-		  margin-top: 30px; 
-	      border:2px solid #AE9BBF;}
-	
-	.header{display: flex;
-    justify-content: space-between;
-    align-items: center;}
-	  
-	  h3 {color: #654477;
-		  font-size: 32px;
-		margin: 5px 0;}
+      .entry {
+        margin-top: 30px;
+        padding: 10px;
+        border: 2px solid #ae9bbf;
+        border-radius: 10px;
+        background-color: #f8f0fa;
+        box-shadow: 4px 4px 0 #c5aed6;
+      }
 
-     .entry p {color: #660D36;
-               font-size: 25px;
-		margin-top:10px;}
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
 
-     .entry .date{         padding: 10px;
-		           border-radius: 10px;
-		           margin: 0 0 0 20px;
-			   background-color: #654477;
-			   color: #E6D9F2; }	
+      h3 {
+        margin: 5px 0;
+        color: #654477;
+        font-size: 32px;
+      }
 
+      .entry p {
+        margin-top: 10px;
+        color: #660d36;
+        font-size: 25px;
+      }
+
+      .entry .date {
+        margin: 0 0 0 20px;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: #654477;
+        color: #e6d9f2;
+      }
     </style>
   </head>
-  
+
   <body>
     <h2>📌 Journal</h2>
-	  
-	<div class="entry">
-		<div class="header">
-		<h3> The start of it all</h3>
-		<p class="date"> 4 Sept, 2026</p> </div>
-		<p> Started yapping [psstttt... Nunu started it all]</p>
-	</div>
+
+    <article class="entry">
+      <div class="header">
+        <h3>The start of it all</h3>
+        <p class="date">4 Sept, 2026</p>
+      </div>
+
+      <p>Started yapping [psstttt... Nunu started it all]</p>
+    </article>
   </body>
 </html>
